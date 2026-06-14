@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 3 | ApexPlanet Internship</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🎯 Task 3: Advanced Web Development</h1>
+        <p>Responsive Design + Interactive Quiz + Live API Data</p>
+    </header>
+
+    <div class="container">
+        <section class="quiz-section">
+            <h2>📝 Interactive Quiz</h2>
+            <div class="quiz-container">
+                <div class="question-area">
+                    <h3 id="questionText">Loading question...</h3>
+                    <div id="optionsArea" class="options"></div>
+                    <button id="nextBtn" class="next-btn">Next Question ➡</button>
+                </div>
+                <div class="score-area">
+                    <p>Score: <span id="score">0</span> / <span id="totalQuestions">5</span></p>
+                </div>
+            </div>
+            <div id="resultArea" class="result"></div>
+        </section>
+
+        <section class="api-section">
+            <h2>😂 Random Joke API</h2>
+            <p>Click below to fetch a random joke from external API</p>
+            <button id="fetchJokeBtn" class="api-btn">Get a Joke 🎉</button>
+            <div id="jokeDisplay" class="joke-box">
+                👆 Click the button to get a joke!
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 ApexPlanet Internship | Task 3 - Advanced Styling & JavaScript</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
